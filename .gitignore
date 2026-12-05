@@ -1,6 +1,22 @@
 .venv/
 __pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Згенеровані дані та результати запусків
 *.csv
 *.json
-.ruff_cache/
-.idea/
+labs/lab03/data/*.sqlite3
+labs/lab03/data/*.sqlite3-*
+labs/lab03/data/*.db
+labs/lab03/data/*.db-*
+labs/lab05/results/
+
+# Навчальні вхідні дані, які мають бути в Git
+!labs/lab02/data/data_v05/targets.json
+!labs/lab03/data/seed.json
+!labs/lab04/data/nvd_sample.json

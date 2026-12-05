@@ -1,1 +1,17 @@
+# Лінтер і форматер (усі ЛР)
 ruff
+
+# ЛР №3: FastAPI + SQLite
+fastapi
+uvicorn
+pydantic
+
+# ЛР №4: Web API та тестування
+requests
+pytest
+
+# ЛР №5: парсинг HTML та аналіз даних
+beautifulsoup4
+numpy>=2,<3
+pandas>=2.2.2,<4
+scipy>=1.13,<2
