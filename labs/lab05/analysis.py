@@ -219,7 +219,7 @@ def build_quality(raw_count: int, result: CleanResult) -> dict[str, int]:
     return quality
 
 
-def group_summary(clean: pd.DataFrame, threshold: int | float) -> pd.DataFrame:
+def group_summary(clean: pd.DataFrame, threshold: float) -> pd.DataFrame:
     """Зведення за групами; невідомі y пропускаються при підрахунку порога.
 
     rows рахує всі рядки групи, known_y лише відомі y. Для групи без відомих y
@@ -296,7 +296,7 @@ def correlation_report(clean: pd.DataFrame) -> dict[str, Any]:
 
 def build_summary(
     variant: int,
-    threshold: int | float,
+    threshold: float,
     quality: dict[str, int],
     numpy_stats: dict[str, float | None],
     correlation: dict[str, Any],

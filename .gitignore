@@ -14,9 +14,12 @@ labs/lab03/data/*.sqlite3
 labs/lab03/data/*.sqlite3-*
 labs/lab03/data/*.db
 labs/lab03/data/*.db-*
-labs/lab05/results/
+labs/lab05/results/*
+!labs/lab05/results/run_01/
 
-# Навчальні вхідні дані, які мають бути в Git
+# Навчальні вхідні дані та один комплект результатів ЛР №5, які мають бути в Git
 !labs/lab02/data/data_v05/targets.json
 !labs/lab03/data/seed.json
 !labs/lab04/data/nvd_sample.json
+!labs/lab05/results/run_01/*.csv
+!labs/lab05/results/run_01/*.json
